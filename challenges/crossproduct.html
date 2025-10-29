@@ -21,7 +21,7 @@ public Vector Cross(Vector other)
     }
     double[] result = new double[3];
     result[0] = this.Components[1] * other.Components[2] - this.Components[2] * other.Components[1];
-    result[1] = this.Components[2] * other.Components[0] - this.Components[0] * other.Components[2]; // Bug: The ghost swapped the indices!
+    result[1] = this.Components[2] * other.Components[0] - this.Components[0] * other.Components[2];
     result[2] = this.Components[0] * other.Components[1] - this.Components[1] * other.Components[0];
     return new Vector(result);
 }
