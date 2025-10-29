@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>👻 The Cursed Dot Product</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>👻 The Cursed Dot Product</h1>
+        <p>The ghost has sabotaged this method! Write tests to expose its tricks and fix the code before it’s too late…</p>
+
+        <h2>Code:</h2>
+        <pre><code>
+public double Dot(Vector other)
+{
+    double result = 0;
+    for (int i = 0; i < this.Components.Length; i++)
+    {
+        result += this.Components[i] * other.Components[i];
+    }
+    return result / 2;
+}
+        </code></pre>
+
+        <h2>Your Task:</h2>
+        <p>Write NUnit tests to uncover the ghost’s sabotage and fix the method.</p>
+    
+    </div>
+</body>
+</html>

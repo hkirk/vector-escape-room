@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💀 Boss Challenge: The Poltergeist Cross Product</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>💀 Boss Challenge: The Poltergeist Cross Product</h1>
+        <p>The ghost saved its worst trick for last! This method is so corrupted, it might break your sanity…</p>
+
+        <h2>Code:</h2>
+        <pre><code>
+public Vector Cross(Vector other)
+{
+    if (this.Components.Length != 3 || other.Components.Length != 3)
+    {
+        throw new ArgumentException("Cross product is only defined for 3D vectors.");
+    }
+    double[] result = new double[3];
+    result[0] = this.Components[1] * other.Components[2] - this.Components[2] * other.Components[1];
+    result[1] = this.Components[2] * other.Components[0] - this.Components[0] * other.Components[2]; // Bug: The ghost swapped the indices!
+    result[2] = this.Components[0] * other.Components[1] - this.Components[1] * other.Components[0];
+    return new Vector(result);
+}
+
+        </code></pre>
+
+        <h2>Your Task:</h2>
+        <p>Write NUnit tests to uncover the ghost’s sabotage and fix the method.</p>
+    </div>
+</body>
+</html>
